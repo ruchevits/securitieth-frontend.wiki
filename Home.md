@@ -1,14 +1,14 @@
-Home page
-![](http://imgur.com/e04S7Qy)
+### Home page
+![](http://i.imgur.com/e04S7Qy.png)
 
-Account menu
-![](http://imgur.com/dVD9bM6)
+### Account menu
+![](http://i.imgur.com/dVD9bM6.png)
 
-Account page
-![](http://imgur.com/fPP5sSM)
+### Account page
+![](http://i.imgur.com/fPP5sSM.png)
 
-Security page
-![](http://imgur.com/6ACjElZ)
+### Security page
+![](http://i.imgur.com/6ACjElZ.png)
 
-Add corporate action
-![](http://imgur.com/Da0Fsmk)
+### Adding corporate action to a security
+![](http://i.imgur.com/Da0Fsmk.png)
